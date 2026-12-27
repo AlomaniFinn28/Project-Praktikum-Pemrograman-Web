@@ -1,0 +1,152 @@
+/* Reset dasar agar tampilan rapi di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f9ff; /* Latar belakang biru sangat muda */
+    color: #1e293b;
+}
+
+/* Navigasi Atas */
+.navbar {
+    background-color: #1e3a8a; /* Biru tua */
+    color: #ffffff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.navbar a:hover, .navbar a.active {
+    background-color: #3b82f6; /* Biru cerah saat hover */
+}
+
+/* Wadah Utama */
+.container {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Kartu Putih (Card) */
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(30, 58, 138, 0.08);
+    margin-bottom: 25px;
+    border-top: 4px solid #2563eb;
+}
+
+.card h2, .card h3 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* Form Input */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #1e3a8a;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bfdbfe;
+    border-radius: 6px;
+    background-color: #f8fafc;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #ffffff;
+}
+
+/* Tombol */
+.btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.btn-primary { background-color: #2563eb; color: #ffffff; }
+.btn-primary:hover { background-color: #1d4ed8; }
+.btn-warning { background-color: #f59e0b; color: #ffffff; }
+.btn-danger  { background-color: #ef4444; color: #ffffff; }
+.btn-secondary { background-color: #64748b; color: #ffffff; }
+
+/* Tabel Data */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background-color: #dbeafe; /* Biru muda untuk header tabel */
+    color: #1e3a8a;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 2px solid #93c5fd;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+}
+
+table tr:hover {
+    background-color: #f0f9ff;
+}
+
+/* Foto Profil Mahasiswa di Tabel */
+.foto-mhs {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #3b82f6;
+}
+
+/* Grid untuk Layout */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Filter Bar */
+.filter-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
